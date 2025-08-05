@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Navbar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+    .group:hover .img-hover {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .group:hover .text-hover {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  </style>
+
+</head>
+<body class="bg-gray-100">
+  <nav class="bg-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex justify-between">
+        <div class="flex space-x-4">
+          <!-- Logo -->
+          <div>
+            <a href="#" class="flex items-center py-5 px-2 text-gray-700 hover:text-gray-900">
+              <svg class="h-6 w-6 mr-1 text-blue-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6l4 2" />
+              </svg>
+              <span class="font-bold">MySite</span>
+            </a>
+          </div>
+
+          <!-- Primary Nav -->
+          <div class="hidden md:flex items-center space-x-1">
+            <a href="nav.html" class="py-5 px-3 text-gray-700 hover:text-blue-500">Home</a>
+            <a href="about.html" class="py-5 px-3 text-gray-700 hover:text-blue-500">About</a>
+            <a href="#" class="py-5 px-3 text-gray-700 hover:text-blue-500">Services</a>
+            <a href="#" class="py-5 px-3 text-gray-700 hover:text-blue-500">Contact</a>
+          </div>
+        </div>
+
+        <!-- Secondary Nav -->
+        <div class="hidden md:flex items-center space-x-1">
+          <a href="#" class="py-2 px-3 bg-blue-500 text-white rounded hover:bg-blue-600">Login</a>
+        </div>
+
+        <!-- Mobile Button -->
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-button" class="mobile-menu-button">
+            <svg class="w-6 h-6 text-gray-700" xmlns="http://www.w3.org/2000/svg" fill="none"
+                 viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden md:hidden px-4 pb-4">
+      <a href="#" class="block py-2 px-2 text-sm text-gray-700 hover:bg-gray-200">Home</a>
+      <a href="#" class="block py-2 px-2 text-sm text-gray-700 hover:bg-gray-200">About</a>
+      <a href="#" class="block py-2 px-2 text-sm text-gray-700 hover:bg-gray-200">Services</a>
+      <a href="#" class="block py-2 px-2 text-sm text-gray-700 hover:bg-gray-200">Contact</a>
+      <a href="#" class="block py-2 px-2 mt-2 text-sm bg-blue-500 text-white rounded text-center hover:bg-blue-600">Login</a>
+    </div>
+  </nav>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-button');
+    const menu = document.querySelector('.mobile-menu');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
+
+<!-- Hero Section -->
+  <section class="relative h-screen bg-cover bg-center" style="background-image: url('1.jpg');">
+    <div class="absolute inset-0 bg-black bg-opacity-60"></div> <!-- Overlay -->
+
+    <div class="relative z-10 flex flex-col justify-center items-center text-center h-full text-white px-4">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Welcome to Our Hospital</h1>
+      <p class="text-lg md:text-2xl mb-6 max-w-2xl">Providing compassionate care with advanced technology and a human touch.</p>
+      <a href="#contact" class="px-6 py-3 bg-blue-500 hover:bg-blue-600 rounded-full text-white text-lg transition">Get Started</a>
+    </div>
+  </section>
+
+
+<section class="py-16 px-4">
+    <div class="max-w-6xl mx-auto bg-gray-100 rounded-xl overflow-hidden group flex flex-col md:flex-row items-center p-6 md:p-12 transition-all duration-500">
+
+      <!-- Image -->
+      <div class="w-full md:w-1/2 flex justify-center items-center relative overflow-hidden h-[300px] md:h-auto">
+        <img src="c.png"
+             alt="Copper Coil"
+             class="img-hover w-[250px] transition-all duration-700 ease-out transform translate-y-[-50px] opacity-0" />
+      </div>
+
+      <!-- Text Content -->
+      <div class="w-full md:w-1/2 mt-8 md:mt-0 md:pl-12">
+        <div class="text-hover transition-all duration-700 ease-out transform translate-x-10 opacity-0">
+          <h3 class="text-2xl font-semibold text-gray-900 mb-2">Copper</h3>
+          <p class="text-gray-600 mb-4">India’s leading producer of copper with a 36% market share.</p>
+          <a href="#" class="text-green-600 font-medium hover:underline">Read More</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+<section class="bg-white py-16 px-4 md:px-8 lg:px-16">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center">
+    
+    <!-- Text Content -->
+    <div class="md:w-1/2 mb-10 md:mb-0">
+      <h2 class="text-4xl font-bold text-gray-800 mb-4">About Us</h2>
+      <p class="text-gray-600 text-lg mb-6">
+        We are committed to delivering quality care and medical excellence. Our dedicated team of professionals ensures every patient receives personalized attention in a safe and welcoming environment.
+      </p>
+      <p class="text-gray-600 text-lg">
+        With years of experience and cutting-edge technology, we strive to be a trusted healthcare partner in the community. Your health is our priority.
+      </p>
+    </div>
+
+    <!-- Image -->
+    <div class="md:w-1/2">
+      <img src="2.jpeg" alt="About Us Image" class="rounded-lg shadow-lg w-full h-auto">
+    </div>
+  </div>
+</section>
+
+
+<section class="bg-gray-100 py-16 px-4 md:px-8 lg:px-16">
+  <div class="max-w-7xl mx-auto text-center">
+    <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Services</h2>
+    <p class="text-gray-600 mb-12 text-lg">
+      We offer a wide range of specialized services to meet the needs of our patients.
+    </p>
+
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      <!-- Card 1 -->
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-xl transition">
+        <div class="text-blue-500 mb-4">
+          <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" stroke-width="1.5"
+               viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M12 8c1.104 0 2-.896 2-2s-.896-2-2-2-2 .896-2 2 .896 2 2 2zm0 0v12"></path>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">24/7 Emergency</h3>
+        <p class="text-gray-600">Quick and efficient emergency care available around the clock.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-xl transition">
+        <div class="text-blue-500 mb-4">
+          <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" stroke-width="1.5"
+               viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M9 12l2 2 4-4"></path>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">Lab Diagnostics</h3>
+        <p class="text-gray-600">Advanced lab testing and accurate diagnostics for all conditions.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-xl transition">
+        <div class="text-blue-500 mb-4">
+          <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" stroke-width="1.5"
+               viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M12 6v6l4 2"></path>
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">Specialist Doctors</h3>
+        <p class="text-gray-600">Consult with highly trained and experienced medical professionals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-gray-100 py-16 px-4 md:px-8 lg:px-16">
+  <div class="max-w-7xl mx-auto text-center">
+    <h2 class="text-4xl font-bold text-gray-800 mb-4">What Our Clients Say</h2>
+    <p class="text-gray-600 mb-12 text-lg">
+      Real stories from people who’ve experienced our services.
+    </p>
+
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      
+      <!-- Testimonial 1 -->
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <div class="mb-4">
+          <img class="w-16 h-16 rounded-full mx-auto border-2 border-blue-500" src="1.jpg" alt="Client Photo">
+        </div>
+        <p class="text-gray-600 mb-4 italic">
+          "Amazing service and professional staff. I felt truly cared for throughout my treatment."
+        </p>
+        <h4 class="text-lg font-semibold text-gray-800">Priya Sharma</h4>
+        <span class="text-sm text-gray-500">New Delhi</span>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <div class="mb-4">
+          <img class="w-16 h-16 rounded-full mx-auto border-2 border-blue-500" src="2.jpeg" alt="Client Photo">
+        </div>
+        <p class="text-gray-600 mb-4 italic">
+          "The facilities were top-notch and the doctors were extremely supportive and knowledgeable."
+        </p>
+        <h4 class="text-lg font-semibold text-gray-800">Ravi Kumar</h4>
+        <span class="text-sm text-gray-500">Hyderabad</span>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <div class="mb-4">
+          <img class="w-16 h-16 rounded-full mx-auto border-2 border-blue-500" src="1.jpg" alt="Client Photo">
+        </div>
+        <p class="text-gray-600 mb-4 italic">
+          "From reception to discharge, everything was smooth and hassle-free. Highly recommended!"
+        </p>
+        <h4 class="text-lg font-semibold text-gray-800">Anjali Verma</h4>
+        <span class="text-sm text-gray-500">Mumbai</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="bg-white py-16 px-4 md:px-8 lg:px-16">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-4xl font-bold text-center text-gray-800 mb-8">Contact Us</h2>
+    <p class="text-center text-gray-600 mb-12 text-lg">
+      We'd love to hear from you! Fill out the form below and we’ll get in touch soon.
+    </p>
+
+    <form action="#" method="POST" class="space-y-6 bg-gray-100 p-8 rounded-lg shadow-md">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+          <input type="text" id="name" name="name" required
+                 class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400" />
+        </div>
+
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+          <input type="email" id="email" name="email" required
+                 class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400" />
+        </div>
+      </div>
+
+      <div>
+        <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+        <input type="text" id="subject" name="subject"
+               class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400" />
+      </div>
+
+      <div>
+        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+        <textarea id="message" name="message" rows="5" required
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"></textarea>
+      </div>
+
+      <div>
+        <button type="submit"
+                class="w-full md:w-auto bg-blue-500 hover:bg-blue-600 text-white font-semibold px-6 py-3 rounded-md transition">
+          Send Message
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="bg-gray-800 text-gray-100 py-10 px-4 md:px-8 lg:px-16">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+    
+    <!-- Logo & Description -->
+    <div>
+      <h2 class="text-2xl font-bold mb-4">MySite</h2>
+      <p class="text-gray-400">
+        Dedicated to providing exceptional service and healthcare excellence for every individual.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+      <ul class="space-y-2 text-gray-400">
+        <li><a href="#" class="hover:text-white transition">Home</a></li>
+        <li><a href="#" class="hover:text-white transition">About Us</a></li>
+        <li><a href="#" class="hover:text-white transition">Services</a></li>
+        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div>
+      <h3 class="text-xl font-semibold mb-4">Our Services</h3>
+      <ul class="space-y-2 text-gray-400">
+        <li><a href="#" class="hover:text-white transition">Emergency</a></li>
+        <li><a href="#" class="hover:text-white transition">Diagnostics</a></li>
+        <li><a href="#" class="hover:text-white transition">Therapies</a></li>
+        <li><a href="#" class="hover:text-white transition">Specialist Care</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div>
+      <h3 class="text-xl font-semibold mb-4">Contact Us</h3>
+      <p class="text-gray-400">123 Health St, MedCity, India</p>
+      <p class="text-gray-400">Email: contact@mysite.com</p>
+      <p class="text-gray-400">Phone: +91 98765 43210</p>
+    </div>
+  </div>
+
+  <!-- Bottom Line -->
+  <div class="mt-10 border-t border-gray-700 pt-6 text-center text-gray-500 text-sm">
+    © 2025 MySite. All rights reserved.
+  </div>
+</footer>
+
+
+</body>
+</html>
